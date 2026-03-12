@@ -1,0 +1,302 @@
+[
+  {
+    "phrase": "break the ice",
+    "meaning": "to make people feel more comfortable in a social situation",
+    "type": "idiom",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "piece of cake",
+    "meaning": "something very easy to do",
+    "type": "idiom", 
+    "level": "basic"
+  },
+  {
+    "phrase": "hit the books",
+    "meaning": "to study hard",
+    "type": "idiom",
+    "level": "basic"
+  },
+  {
+    "phrase": "call it a day",
+    "meaning": "to stop working for the day",
+    "type": "idiom",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "under the weather",
+    "meaning": "feeling sick or unwell",
+    "type": "idiom",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "spill the beans",
+    "meaning": "to reveal a secret",
+    "type": "idiom",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "bite the bullet",
+    "meaning": "to face a difficult situation with courage",
+    "type": "idiom",
+    "level": "advanced"
+  },
+  {
+    "phrase": "cost an arm and a leg",
+    "meaning": "to be very expensive",
+    "type": "idiom",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "once in a blue moon",
+    "meaning": "very rarely",
+    "type": "idiom",
+    "level": "advanced"
+  },
+  {
+    "phrase": "the ball is in your court",
+    "meaning": "it's your turn to make a decision",
+    "type": "idiom",
+    "level": "advanced"
+  },
+  {
+    "phrase": "How are you doing?",
+    "meaning": "A casual way to ask about someone's well-being",
+    "type": "greeting",
+    "level": "basic"
+  },
+  {
+    "phrase": "Nice to meet you",
+    "meaning": "A polite expression when meeting someone for the first time",
+    "type": "greeting",
+    "level": "basic"
+  },
+  {
+    "phrase": "What's up?",
+    "meaning": "An informal greeting asking what's happening",
+    "type": "greeting",
+    "level": "basic"
+  },
+  {
+    "phrase": "Long time no see",
+    "meaning": "Said when you haven't seen someone for a while",
+    "type": "greeting",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "How's it going?",
+    "meaning": "A casual way to ask how someone is",
+    "type": "greeting",
+    "level": "basic"
+  },
+  {
+    "phrase": "Could you please help me?",
+    "meaning": "A polite way to ask for assistance",
+    "type": "request",
+    "level": "basic"
+  },
+  {
+    "phrase": "Would you mind if I...?",
+    "meaning": "A polite way to ask permission",
+    "type": "request",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I was wondering if you could...",
+    "meaning": "A very polite way to make a request",
+    "type": "request",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "Do you happen to know...?",
+    "meaning": "A polite way to ask if someone knows something",
+    "type": "request",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I'd appreciate it if you could...",
+    "meaning": "A formal way to make a request",
+    "type": "request",
+    "level": "advanced"
+  },
+  {
+    "phrase": "Thank you so much",
+    "meaning": "A way to express strong gratitude",
+    "type": "gratitude",
+    "level": "basic"
+  },
+  {
+    "phrase": "I really appreciate it",
+    "meaning": "Expressing sincere thanks",
+    "type": "gratitude",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I can't thank you enough",
+    "meaning": "Expressing very strong gratitude",
+    "type": "gratitude",
+    "level": "advanced"
+  },
+  {
+    "phrase": "You're a lifesaver",
+    "meaning": "Thanking someone who helped in a difficult situation",
+    "type": "gratitude",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I owe you one",
+    "meaning": "Expressing that you'll return the favor",
+    "type": "gratitude",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I'm sorry for the inconvenience",
+    "meaning": "Apologizing for causing trouble",
+    "type": "apology",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "My apologies",
+    "meaning": "A formal way to say sorry",
+    "type": "apology",
+    "level": "advanced"
+  },
+  {
+    "phrase": "I didn't mean to...",
+    "meaning": "Explaining that something was unintentional",
+    "type": "apology",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "It's my fault",
+    "meaning": "Taking responsibility for a mistake",
+    "type": "apology",
+    "level": "basic"
+  },
+  {
+    "phrase": "I take full responsibility",
+    "meaning": "Accepting complete blame",
+    "type": "apology",
+    "level": "advanced"
+  },
+  {
+    "phrase": "In my opinion",
+    "meaning": "Introducing your personal view",
+    "type": "opinion",
+    "level": "basic"
+  },
+  {
+    "phrase": "I believe that...",
+    "meaning": "Expressing what you think is true",
+    "type": "opinion",
+    "level": "basic"
+  },
+  {
+    "phrase": "From my perspective",
+    "meaning": "Sharing your point of view",
+    "type": "opinion",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "As far as I'm concerned",
+    "meaning": "In my opinion",
+    "type": "opinion",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I'm inclined to think that...",
+    "meaning": "I tend to believe that...",
+    "type": "opinion",
+    "level": "advanced"
+  },
+  {
+    "phrase": "What do you think?",
+    "meaning": "Asking for someone's opinion",
+    "type": "question",
+    "level": "basic"
+  },
+  {
+    "phrase": "How do you feel about...?",
+    "meaning": "Asking for someone's opinion or reaction",
+    "type": "question",
+    "level": "basic"
+  },
+  {
+    "phrase": "What's your take on...?",
+    "meaning": "What's your opinion about...?",
+    "type": "question",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "Could you elaborate on that?",
+    "meaning": "Can you explain that in more detail?",
+    "type": "question",
+    "level": "advanced"
+  },
+  {
+    "phrase": "What are your thoughts on...?",
+    "meaning": "What do you think about...?",
+    "type": "question",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I agree with you",
+    "meaning": "Expressing that you have the same opinion",
+    "type": "agreement",
+    "level": "basic"
+  },
+  {
+    "phrase": "That's exactly what I think",
+    "meaning": "Strong agreement",
+    "type": "agreement",
+    "level": "basic"
+  },
+  {
+    "phrase": "You're absolutely right",
+    "meaning": "Complete agreement",
+    "type": "agreement",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I couldn't agree more",
+    "meaning": "I completely agree",
+    "type": "agreement",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "You have a point there",
+    "meaning": "Acknowledging that someone's argument is valid",
+    "type": "agreement",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I'm afraid I disagree",
+    "meaning": "Politely expressing disagreement",
+    "type": "disagreement",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I see it differently",
+    "meaning": "Having a different opinion",
+    "type": "disagreement",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "I'm not so sure about that",
+    "meaning": "Expressing doubt or disagreement",
+    "type": "disagreement",
+    "level": "intermediate"
+  },
+  {
+    "phrase": "That's not necessarily true",
+    "meaning": "Questioning the accuracy of a statement",
+    "type": "disagreement",
+    "level": "advanced"
+  },
+  {
+    "phrase": "I beg to differ",
+    "meaning": "Formal way to express disagreement",
+    "type": "disagreement",
+    "level": "advanced"
+  }
+]

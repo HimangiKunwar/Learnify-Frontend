@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "title": "Grammar Pre-Assessment",
+    "description": "Adaptive grammar assessment to determine student proficiency level",
+    "version": "1.0",
+    "totalQuestions": 45,
+    "timeLimit": 30,
+    "createdAt": "2024-12-19T10:30:00.000Z"
+  },
+  "levels": {
+    "easy": {
+      "description": "Basic grammar concepts (A1-A2)",
+      "passingScore": 70,
+      "questions": [
+        {
+          "id": "easy_1",
+          "type": "multiple_choice",
+          "topic": "present_simple",
+          "question": "She ___ to school every day.",
+          "options": ["go", "goes", "going", "gone"],
+          "correctAnswer": 1,
+          "explanation": "With third person singular (she/he/it), we add -s or -es to the base verb in present simple.",
+          "points": 1
+        },
+        {
+          "id": "easy_2",
+          "type": "multiple_choice",
+          "topic": "articles",
+          "question": "I need ___ apple for my lunch.",
+          "options": ["a", "an", "the", "no article"],
+          "correctAnswer": 1,
+          "explanation": "We use 'an' before words that start with a vowel sound. 'Apple' starts with the vowel sound /æ/.",
+          "points": 1
+        },
+        {
+          "id": "easy_3",
+          "type": "multiple_choice",
+          "topic": "present_continuous",
+          "question": "They ___ playing football right now.",
+          "options": ["is", "am", "are", "be"],
+          "correctAnswer": 2,
+          "explanation": "With plural subjects like 'they', we use 'are' in present continuous tense.",
+          "points": 1
+        },
+        {
+          "id": "easy_4",
+          "type": "multiple_choice",
+          "topic": "past_simple",
+          "question": "I ___ a movie yesterday.",
+          "options": ["watch", "watched", "watching", "will watch"],
+          "correctAnswer": 1,
+          "explanation": "Past simple tense is used for completed actions in the past. Regular verbs add -ed.",
+          "points": 1
+        },
+        {
+          "id": "easy_5",
+          "type": "multiple_choice",
+          "topic": "prepositions",
+          "question": "The book is ___ the table.",
+          "options": ["in", "on", "at", "by"],
+          "correctAnswer": 1,
+          "explanation": "We use 'on' to show something is positioned on top of a surface.",
+          "points": 1
+        },
+        {
+          "id": "easy_6",
+          "type": "multiple_choice",
+          "topic": "subject_verb_agreement",
+          "question": "My brother ___ very tall.",
+          "options": ["am", "is", "are", "be"],
+          "correctAnswer": 1,
+          "explanation": "With singular subjects like 'my brother', we use 'is' with the verb 'be'.",
+          "points": 1
+        },
+        {
+          "id": "easy_7",
+          "type": "multiple_choice",
+          "topic": "modal_verbs",
+          "question": "You ___ wear a helmet when riding a bike.",
+          "options": ["can", "should", "might", "would"],
+          "correctAnswer": 1,
+          "explanation": "'Should' expresses advice or recommendation for safety.",
+          "points": 1
+        },
+        {
+          "id": "easy_8",
+          "type": "multiple_choice",
+          "topic": "future_simple",
+          "question": "I ___ visit my grandmother tomorrow.",
+          "options": ["will", "would", "should", "could"],
+          "correctAnswer": 0,
+          "explanation": "'Will' is used to express future intentions or plans.",
+          "points": 1
+        },
+        {
+          "id": "easy_9",
+          "type": "multiple_choice",
+          "topic": "comparative",
+          "question": "This book is ___ than that one.",
+          "options": ["good", "better", "best", "more good"],
+          "correctAnswer": 1,
+          "explanation": "'Better' is the comparative form of 'good'. We don't say 'more good'.",
+          "points": 1
+        },
+        {
+          "id": "easy_10",
+          "type": "multiple_choice",
+          "topic": "present_perfect",
+          "question": "I ___ finished my homework.",
+          "options": ["has", "have", "had", "having"],
+          "correctAnswer": 1,
+          "explanation": "With 'I', we use 'have' in present perfect tense (have + past participle).",
+          "points": 1
+        },
+        {
+          "id": "easy_11",
+          "type": "multiple_choice",
+          "topic": "conjunctions",
+          "question": "I like tea ___ coffee.",
+          "options": ["but", "and", "or", "so"],
+          "correctAnswer": 1,
+          "explanation": "'And' is used to connect two similar things or ideas.",
+          "points": 1
+        },
+        {
+          "id": "easy_12",
+          "type": "multiple_choice",
+          "topic": "gerunds",
+          "question": "I enjoy ___ books in my free time.",
+          "options": ["read", "reading", "to read", "reads"],
+          "correctAnswer": 1,
+          "explanation": "After 'enjoy', we use the gerund form (verb + -ing).",
+          "points": 1
+        },
+        {
+          "id": "easy_13",
+          "type": "multiple_choice",
+          "topic": "superlative",
+          "question": "She is the ___ student in the class.",
+          "options": ["smart", "smarter", "smartest", "most smart"],
+          "correctAnswer": 2,
+          "explanation": "For one-syllable adjectives, we add -est to form the superlative.",
+          "points": 1
+        },
+        {
+          "id": "easy_14",
+          "type": "multiple_choice",
+          "topic": "prepositions_time",
+          "question": "The meeting is ___ 3 o'clock.",
+          "options": ["in", "on", "at", "by"],
+          "correctAnswer": 2,
+          "explanation": "We use 'at' with specific times (3 o'clock, noon, midnight).",
+          "points": 1
+        },
+        {
+          "id": "easy_15",
+          "type": "multiple_choice",
+          "topic": "past_continuous",
+          "question": "I ___ TV when you called.",
+          "options": ["watch", "watched", "was watching", "am watching"],
+          "correctAnswer": 2,
+          "explanation": "Past continuous (was/were + -ing) shows an ongoing action interrupted by another action.",
+          "points": 1
+        }
+      ]
+    },
+    "medium": {
+      "description": "Intermediate grammar concepts (B1-B2)",
+      "passingScore": 65,
+      "questions": [
+        {
+          "id": "medium_1",
+          "type": "multiple_choice",
+          "topic": "conditionals",
+          "question": "If I ___ you, I would accept the job offer.",
+          "options": ["am", "was", "were", "be"],
+          "correctAnswer": 2,
+          "explanation": "In second conditional (hypothetical situations), we use 'were' for all subjects, including I/he/she/it.",
+          "points": 2
+        },
+        {
+          "id": "medium_2",
+          "type": "multiple_choice",
+          "topic": "passive_voice",
+          "question": "The report ___ by the team yesterday.",
+          "options": ["completed", "was completed", "has completed", "completing"],
+          "correctAnswer": 1,
+          "explanation": "Passive voice in past simple: was/were + past participle. The report received the action.",
+          "points": 2
+        },
+        {
+          "id": "medium_3",
+          "type": "multiple_choice",
+          "topic": "relative_clauses",
+          "question": "The woman ___ lives next door is a doctor.",
+          "options": ["which", "who", "whose", "where"],
+          "correctAnswer": 1,
+          "explanation": "'Who' is used to refer to people in relative clauses.",
+          "points": 2
+        },
+        {
+          "id": "medium_4",
+          "type": "multiple_choice",
+          "topic": "reported_speech",
+          "question": "She said she ___ the movie the previous week.",
+          "options": ["sees", "saw", "had seen", "has seen"],
+          "correctAnswer": 2,
+          "explanation": "In reported speech, past simple becomes past perfect when reporting past events.",
+          "points": 2
+        },
+        {
+          "id": "medium_5",
+          "type": "multiple_choice",
+          "topic": "present_perfect_continuous",
+          "question": "I ___ for this company for five years.",
+          "options": ["work", "worked", "have worked", "have been working"],
+          "correctAnswer": 3,
+          "explanation": "Present perfect continuous emphasizes the ongoing nature of an action from past to present.",
+          "points": 2
+        },
+        {
+          "id": "medium_6",
+          "type": "multiple_choice",
+          "topic": "modal_verbs_deduction",
+          "question": "She's not answering her phone. She ___ be sleeping.",
+          "options": ["can", "must", "should", "would"],
+          "correctAnswer": 1,
+          "explanation": "'Must' expresses strong logical deduction or certainty about present situations.",
+          "points": 2
+        },
+        {
+          "id": "medium_7",
+          "type": "multiple_choice",
+          "topic": "infinitives",
+          "question": "I decided ___ a new language this year.",
+          "options": ["learning", "to learn", "learn", "learned"],
+          "correctAnswer": 1,
+          "explanation": "After 'decide', we use the infinitive form (to + base verb).",
+          "points": 2
+        },
+        {
+          "id": "medium_8",
+          "type": "multiple_choice",
+          "topic": "past_perfect",
+          "question": "By the time I arrived, they ___ already left.",
+          "options": ["have", "had", "has", "having"],
+          "correctAnswer": 1,
+          "explanation": "Past perfect (had + past participle) shows an action completed before another past action.",
+          "points": 2
+        },
+        {
+          "id": "medium_9",
+          "type": "multiple_choice",
+          "topic": "articles_advanced",
+          "question": "___ honesty is the best policy.",
+          "options": ["A", "An", "The", "No article"],
+          "correctAnswer": 3,
+          "explanation": "Abstract nouns used in general statements don't require articles.",
+          "points": 2
+        },
+        {
+          "id": "medium_10",
+          "type": "multiple_choice",
+          "topic": "conjunctions_advanced",
+          "question": "___ it was raining, we decided to go for a walk.",
+          "options": ["Because", "Although", "Since", "As"],
+          "correctAnswer": 1,
+          "explanation": "'Although' introduces a contrast - despite the rain, they still went walking.",
+          "points": 2
+        },
+        {
+          "id": "medium_11",
+          "type": "multiple_choice",
+          "topic": "future_perfect",
+          "question": "By next year, I ___ my degree.",
+          "options": ["will finish", "will have finished", "finish", "am finishing"],
+          "correctAnswer": 1,
+          "explanation": "Future perfect (will have + past participle) shows completion before a future time.",
+          "points": 2
+        },
+        {
+          "id": "medium_12",
+          "type": "multiple_choice",
+          "topic": "subjunctive",
+          "question": "I suggest that he ___ more carefully.",
+          "options": ["drives", "drive", "driving", "to drive"],
+          "correctAnswer": 1,
+          "explanation": "After 'suggest that', we use the subjunctive form (base verb without -s).",
+          "points": 2
+        },
+        {
+          "id": "medium_13",
+          "type": "multiple_choice",
+          "topic": "mixed_conditionals",
+          "question": "If you had studied harder, you ___ the exam now.",
+          "options": ["would pass", "will pass", "would have passed", "pass"],
+          "correctAnswer": 0,
+          "explanation": "Mixed conditional: past condition (had studied) with present result (would pass now).",
+          "points": 2
+        },
+        {
+          "id": "medium_14",
+          "type": "multiple_choice",
+          "topic": "causative_verbs",
+          "question": "I had my car ___ yesterday.",
+          "options": ["repair", "repaired", "repairing", "to repair"],
+          "correctAnswer": 1,
+          "explanation": "Causative 'have': have + object + past participle (someone else did the action).",
+          "points": 2
+        },
+        {
+          "id": "medium_15",
+          "type": "multiple_choice",
+          "topic": "emphatic_structures",
+          "question": "It was John ___ broke the window.",
+          "options": ["who", "which", "that", "whom"],
+          "correctAnswer": 0,
+          "explanation": "In cleft sentences emphasizing a person, we use 'who' (It was + person + who).",
+          "points": 2
+        }
+      ]
+    },
+    "hard": {
+      "description": "Advanced grammar concepts (C1-C2)",
+      "passingScore": 60,
+      "questions": [
+        {
+          "id": "hard_1",
+          "type": "multiple_choice",
+          "topic": "inversion",
+          "question": "Not only ___ the exam, but she also got the highest score.",
+          "options": ["she passed", "did she pass", "she did pass", "passed she"],
+          "correctAnswer": 1,
+          "explanation": "After negative adverbials like 'Not only', we use subject-auxiliary inversion (auxiliary + subject + main verb).",
+          "points": 3
+        },
+        {
+          "id": "hard_2",
+          "type": "multiple_choice",
+          "topic": "subjunctive_advanced",
+          "question": "It is imperative that every student ___ the safety regulations.",
+          "options": ["follows", "follow", "following", "to follow"],
+          "correctAnswer": 1,
+          "explanation": "After expressions of necessity/importance, we use the subjunctive (base form) regardless of subject.",
+          "points": 3
+        },
+        {
+          "id": "hard_3",
+          "type": "multiple_choice",
+          "topic": "participle_clauses",
+          "question": "___ by the news, she couldn't speak for several minutes.",
+          "options": ["Shocking", "Shocked", "Having shocked", "To shock"],
+          "correctAnswer": 1,
+          "explanation": "Past participle shows the subject received the action (she was shocked by the news).",
+          "points": 3
+        },
+        {
+          "id": "hard_4",
+          "type": "multiple_choice",
+          "topic": "conditional_inversion",
+          "question": "___ I known about the traffic, I would have left earlier.",
+          "options": ["If", "Had", "Should", "Were"],
+          "correctAnswer": 1,
+          "explanation": "Third conditional inversion: 'Had + subject + past participle' replaces 'If + past perfect'.",
+          "points": 3
+        },
+        {
+          "id": "hard_5",
+          "type": "multiple_choice",
+          "topic": "complex_passive",
+          "question": "The problem is believed ___ solved by next month.",
+          "options": ["to be", "being", "to have been", "having been"],
+          "correctAnswer": 0,
+          "explanation": "Passive infinitive construction: be + believed/thought/said + to be + past participle.",
+          "points": 3
+        },
+        {
+          "id": "hard_6",
+          "type": "multiple_choice",
+          "topic": "advanced_modals",
+          "question": "You ___ have told me about the meeting earlier.",
+          "options": ["should", "would", "could", "might"],
+          "correctAnswer": 0,
+          "explanation": "'Should have + past participle' expresses criticism about past actions that didn't happen.",
+          "points": 3
+        },
+        {
+          "id": "hard_7",
+          "type": "multiple_choice",
+          "topic": "nominalization",
+          "question": "The ___ of the new policy caused widespread protests.",
+          "options": ["implement", "implementing", "implementation", "implemented"],
+          "correctAnswer": 2,
+          "explanation": "Nominalization: converting verbs to nouns for formal/academic writing. 'Implementation' is the noun form.",
+          "points": 3
+        },
+        {
+          "id": "hard_8",
+          "type": "multiple_choice",
+          "topic": "ellipsis",
+          "question": "She can speak French fluently, and so ___ her sister.",
+          "options": ["can", "does", "is", "has"],
+          "correctAnswer": 0,
+          "explanation": "In ellipsis with 'so', we repeat the auxiliary verb from the first clause ('can').",
+          "points": 3
+        },
+        {
+          "id": "hard_9",
+          "type": "multiple_choice",
+          "topic": "fronting",
+          "question": "Rarely ___ such dedication in a student.",
+          "options": ["I have seen", "have I seen", "I see", "do I see"],
+          "correctAnswer": 1,
+          "explanation": "After frequency adverbs like 'rarely' at the beginning, we use inversion (auxiliary + subject).",
+          "points": 3
+        },
+        {
+          "id": "hard_10",
+          "type": "multiple_choice",
+          "topic": "complex_relatives",
+          "question": "The extent ___ the damage was caused remains unclear.",
+          "options": ["to which", "in which", "by which", "at which"],
+          "correctAnswer": 0,
+          "explanation": "'To which' relates to 'extent' - the extent to which something happens (degree/level).",
+          "points": 3
+        },
+        {
+          "id": "hard_11",
+          "type": "multiple_choice",
+          "topic": "discourse_markers",
+          "question": "The project was challenging; ___, it was completed on time.",
+          "options": ["however", "nevertheless", "moreover", "furthermore"],
+          "correctAnswer": 1,
+          "explanation": "'Nevertheless' shows contrast despite difficulties - formal equivalent of 'but still'.",
+          "points": 3
+        },
+        {
+          "id": "hard_12",
+          "type": "multiple_choice",
+          "topic": "perfect_infinitive",
+          "question": "She pretended ___ the instructions, but she was clearly confused.",
+          "options": ["to understand", "understanding", "to have understood", "having understood"],
+          "correctAnswer": 2,
+          "explanation": "Perfect infinitive (to have + past participle) shows the action happened before the main verb.",
+          "points": 3
+        },
+        {
+          "id": "hard_13",
+          "type": "multiple_choice",
+          "topic": "cleft_sentences",
+          "question": "___ concerns me most is the lack of communication.",
+          "options": ["That", "What", "Which", "It"],
+          "correctAnswer": 1,
+          "explanation": "'What' introduces a noun clause acting as subject - 'What concerns me' = 'The thing that concerns me'.",
+          "points": 3
+        },
+        {
+          "id": "hard_14",
+          "type": "multiple_choice",
+          "topic": "advanced_conjunctions",
+          "question": "___ his wealth, he leads a very simple lifestyle.",
+          "options": ["Despite", "Although", "Notwithstanding", "In spite"],
+          "correctAnswer": 2,
+          "explanation": "'Notwithstanding' is formal, meaning 'despite' - used before nouns without 'of'.",
+          "points": 3
+        },
+        {
+          "id": "hard_15",
+          "type": "multiple_choice",
+          "topic": "complex_tenses",
+          "question": "By the time you read this, I ___ for three hours.",
+          "options": ["will be traveling", "will have been traveling", "would be traveling", "would have traveled"],
+          "correctAnswer": 1,
+          "explanation": "Future perfect continuous shows ongoing action continuing up to a future point in time.",
+          "points": 3
+        }
+      ]
+    }
+  },
+  "scoringRules": {
+    "easy": { "correct": 1, "incorrect": 0 },
+    "medium": { "correct": 2, "incorrect": 0 },
+    "hard": { "correct": 3, "incorrect": 0 }
+  },
+  "levelDetermination": {
+    "beginner": { "minScore": 0, "maxScore": 30 },
+    "intermediate": { "minScore": 31, "maxScore": 60 },
+    "advanced": { "minScore": 61, "maxScore": 90 }
+  }
+}
